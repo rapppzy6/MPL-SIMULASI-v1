@@ -1,0 +1,18 @@
+{
+  "title": "MLBB hero and item asset registry",
+  "status": "SCHEMA_ONLY_NO_OFFICIAL_ASSETS_IMPORTED",
+  "rules": [
+    "Only use verified official/in-game hero artwork and exact in-game hero names.",
+    "Only use verified in-game item icons and exact in-game item names.",
+    "Do not use AI-generated or unrelated images as substitutes.",
+    "Record source and usage permission for every imported asset."
+  ],
+  "heroes": [],
+  "items": [],
+  "note": "Empty lists mean no hero/item asset has been verified and bundled yet.",
+  "presentation": {
+    "hero_visuals": "STATIC_IMAGE_ONLY",
+    "animation_required": false,
+    "description": "Use one verified in-game hero image/portrait per selected hero; no hero animation is required."
+  }
+}
